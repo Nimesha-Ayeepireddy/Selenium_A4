@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Assignment.TC_DWS_002">
+        <methods>
+          <include name="viewproductdetails"/>
+        </methods>
+      </class> <!-- Assignment.TC_DWS_002 -->
+      <class name="Assignment.TC_DWS_019">
+        <methods>
+          <include name="newproductsToCart"/>
+        </methods>
+      </class> <!-- Assignment.TC_DWS_019 -->
+      <class name="Assignment.TC_DWS_003">
+        <methods>
+          <include name="buildownproduct"/>
+        </methods>
+      </class> <!-- Assignment.TC_DWS_003 -->
+      <class name="Assignment.TC_DWS_020">
+        <methods>
+          <include name="myAccountTochangePassword"/>
+        </methods>
+      </class> <!-- Assignment.TC_DWS_020 -->
+      <class name="Assignment.TC_DWS_001">
+        <methods>
+          <include name="tonavigatebooks"/>
+        </methods>
+      </class> <!-- Assignment.TC_DWS_001 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

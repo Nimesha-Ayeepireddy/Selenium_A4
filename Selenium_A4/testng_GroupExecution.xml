@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+  <groups>
+      <run>
+         <include name="Smoke"></include>
+  
+  </run>
+  
+  </groups>
+    <classes>
+      <class name="Assignment.TC_DWS_006"/>
+      <class name="Assignment.TC_DWS_017"/>
+      <class name="Assignment.TC_DWS_007"/>
+      <class name="Assignment.TC_DWS_018"/>
+      <class name="Assignment.TC_DWS_004"/>
+      <class name="Assignment.TC_DWS_015"/>
+      <class name="Assignment.TC_DWS_005"/>
+      <class name="Assignment.TC_DWS_016"/>
+      <class name="Assignment.TC_DWS_008"/>
+      <class name="Assignment.TC_DWS_019"/>
+      <class name="Assignment.TC_DWS_009"/>
+      <class name="Assignment.TC_DWS_020"/>
+      <class name="Assignment.TC_DWS_010"/>
+      <class name="Assignment.TC_DWS_002"/>
+      <class name="Assignment.TC_DWS_013"/>
+      <class name="Assignment.TC_DWS_003"/>
+      <class name="Assignment.TC_DWS_014"/>
+      <class name="Assignment.TC_DWS_011"/>
+      <class name="Assignment.TC_DWS_001"/>
+      <class name="Assignment.TC_DWS_012"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
